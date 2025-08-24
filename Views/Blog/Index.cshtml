@@ -1,0 +1,23 @@
+@{
+    ViewData["Title"] = "Blog Index";
+    ViewData["Message"] = "Welcome to the Blog Index";
+}
+<div class="text-center">
+    <h2>@ViewData["Message"]</h2>
+
+    <p>Explore our latest blog posts.</p>
+    <ul class="list-group">
+        <li class="list-group-item"><a href="blog/2013/12">blog/2013/12(valid)</a></li>
+        <li class="list-group-item"><a href="blog/2013/12/25">blog/2013/12/25(valid)</a></li>
+        <li class="list-group-item"><a href="blog/2029/12/02">blog/2029/12/02(Invalid)</a></li>
+    </ul>
+    <div class="cart-mt-4">
+        <div class="card-body">
+            <h5>Route Constraints demo</h5>
+            <p>This demo showcases how to use route constraints in ASP.NET Core routing.</p>
+        </div>
+    </div>
+    <p class="mt-4">
+        <a href="/">Back to Home</a>
+    </p>
+</div>

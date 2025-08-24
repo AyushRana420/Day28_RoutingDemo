@@ -1,0 +1,13 @@
+@{
+    ViewData["Title"] = "User Profile";
+    ViewData["Message"] = "Welcome to your profile";
+}
+<div class="text-center">
+    <h1 class="display-4">@ViewData["Title"]</h1>
+    <p>@ViewData["Message"]</p>
+    <div class="mt-4">
+        <h5>User Details</h5>
+        <p>Here are your profile details:</p>
+        <h5>Profile Information: @ViewData["Username"]</h5>
+    </div>
+</div>
